@@ -31,7 +31,7 @@ const Footer = () => {
         <li>Corporate Information</li>
         <li>Contsct Us</li>
       </ul>
-      <p className='copyright-text'> 1997-2023 Netflix, Inc &copy; Kuruet</p>
+      <p className='copyright-text'> 1997-2023 Netflix, Inc &copy; Pratik</p>
       
     </div>
   )
